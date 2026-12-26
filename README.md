@@ -67,16 +67,8 @@ erDiagram
 
 Filtres disponibles : année, mois ou trimestre, hôtel, type de client et segment de marché.
 
-📄 [Voir les captures du tableau de bord](Doc1.pdf) (les valeurs affichées dépendent des filtres actifs au moment de la capture).
+📄 Voir les captures du tableau de bord(Captures_Dashboard.pdf) (les valeurs affichées dépendent des filtres actifs au moment de la capture).
 
-## 🚀 Utilisation
-
-1. Cloner le dépôt :
-   ```bash
-   git clone https://github.com/VOTRE-NOM/VOTRE-DEPOT.git
-   ```
-2. Ouvrir Power BI Desktop et importer les sept fichiers Excel (feuille `Feuil1`).
-3. Créer les relations un-à-plusieurs sur les colonnes `id_*` indiquées dans le schéma.
 
 ## ⚠️ Points d’attention sur les données
 
@@ -89,6 +81,4 @@ Filtres disponibles : année, mois ou trimestre, hôtel, type de client et segme
 
 Power BI · Excel · Modélisation en étoile
 
-## 👤 Auteur
 
-**YEO** · [GitHub](https://github.com/VOTRE-NOM
